@@ -22,7 +22,6 @@ A user opens the web app and navigates to their account from the home screen. On
 - Home page (simple landing page)
 - Login/Sign Up
 - Account (displays all of their projects)
-<-- insert image of home !-->
 - Single Post
 
 #### Extra:
