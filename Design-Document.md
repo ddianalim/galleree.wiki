@@ -10,7 +10,6 @@ A user opens the web app and navigates to their account from the home screen. On
 # Technical
 ## Models
 - User
-- Timeline (has all posts)
 - Project (post)
   - title
   - photo
