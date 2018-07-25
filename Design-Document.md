@@ -28,6 +28,7 @@ A user opens the web app and navigates to their account from the home screen. On
 - Search (searches title/description)
 - Timeline view of projects or all projects view
 - Account settings
+- Username displayed next to Login/logout
 ​
 ## Routes
 - Index/Home
