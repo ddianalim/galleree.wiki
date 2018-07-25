@@ -69,6 +69,10 @@ A user opens the web app and navigates to their account from the home screen. On
 - Display posts on account
 - Login/logout function 
 - Authenticate separate accounts feature
+
+####Extra:
+- Username displayed next to Login/logout
+- Editable posts!!
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
