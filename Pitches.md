@@ -4,7 +4,7 @@
 
 A problem a lot of people are faced with is not having enough space. 
 Projects take up a lot of that space, and my website, Galleree, allows users to upload their projects into an online portfolio. They can then get rid of their physical work, guilt free. 
-Galleree, is for students, parents of young children, artists, or anyone who creates a lot of content. 
+Galleree is for students, parents of young children, artists, or anyone who creates a lot of content. 
 Simply snap a photo, add some information about your work, and upload it to your account. Galleree will stores you work and display it in a simple and organized way.
 
 ## Regular Pitch
