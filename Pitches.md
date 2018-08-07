@@ -25,4 +25,4 @@ My website is targeted at any individuals who have a lot of work that they want 
 My website is unique because it allows people to not only store their work, but also see it in a simple and organized way.
 
 From artwork to posters to paper projects, Galleree will store it all for you. 
-Because you really don't need to keep holding onto your 8th grade science fair poster.
+Because you really don't need to keep holding onto all of your middle school science fair projects.
