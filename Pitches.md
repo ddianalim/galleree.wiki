@@ -14,7 +14,7 @@ Not only does Galleree store your work, it will also display it in a simple and 
 
 ## Regular Pitch
 Any student, artist or parent will probably agree with me when I say that projects take up a lot of space. And this usually results in having to decide what work to keep and what work to throw away, which is a really difficult task.
-“Should I keep that project just in case? What if I need it in the future? It’s sitting in the back of my closet, but maybe I’ll actually display it one day.”
+“Should I keep that art project just in case? What if I need it in the future? It’s sitting in the back of my closet, but maybe I’ll actually display it one day.”
 
 My website, Galleree, allows users to upload their projects into an online portfolio. Users can view their projects in an organized timeline and add a title, picture, date and description to each post.
 
@@ -24,5 +24,5 @@ My website is targeted at any individuals who have a lot of work that they want 
 
 My website is unique because it allows people to not only store their work, but also see it in a simple and organized way.
 
-From artwork to posters to paper projects, Galleree will store it all for you. 
+From pen and paper sketches to macaroni art to paper projects, Galleree will store it all for you. 
 Because you really don't need to keep holding onto all of your middle school science fair projects.
