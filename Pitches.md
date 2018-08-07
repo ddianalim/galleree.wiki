@@ -20,8 +20,9 @@ My website, Galleree, allows users to upload their projects into an online portf
 
 Once the project has been uploaded, users can get rid of the physical project, guilt free.
 
-My website is targeted at any individuals who have a lot of projects that they want to keep. This mainly includes students or parents of young children who create a lot of content but don't have the physical space to store it. With Galleree, a parent could simply store all their projects on their account.
+My website is targeted at any individuals who have a lot of work that they want to keep. This mainly includes students or parents of young children who create a lot of content but don't have the physical space to store it. With Galleree, a parent can easily keep all of their kid's crayon on napkin drawings online.
 
 My website is unique because it allows people to not only store their work, but also see it in a simple and organized way.
 
-From artwork to posters to paper projects, Galleree will store it all for you.
+From artwork to posters to paper projects, Galleree will store it all for you. 
+Because you really don't need to keep holding onto your 8th grade science fair poster.
